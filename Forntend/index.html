@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RRF Translator</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="logo">RRF Translator</div>
+        <button id="themeBtn">Dark</button>
+      </header>
+
+      <div class="card">
+        <div class="toolbar">
+          <select id="sourceLang">
+            <option value="auto">Deteksi</option>
+            <option value="id">Indonesia</option>
+            <option value="en">English</option>
+          </select>
+
+          <button id="swapBtn">⇄</button>
+
+          <select id="targetLang">
+            <option value="en">English</option>
+            <option value="id">Indonesia</option>
+          </select>
+        </div>
+
+        <div class="content">
+          <textarea
+            id="inputText"
+            placeholder="Ketik atau paste teks untuk diterjemahkan..."
+          ></textarea>
+
+          <div class="divider"></div>
+
+          <div class="output-area">
+            <div id="outputText" class="output"></div>
+
+            <div class="actions">
+              <button id="copyBtn">Copy</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
